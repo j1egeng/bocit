@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="bocit-interfaces" />
+        <module name="bocit-quartz" />
+        <module name="bocit-generator" />
+        <module name="bocit-common" />
+        <module name="bocit-opwt" />
+        <module name="bocit-bdap" />
+        <module name="bocit-framework" />
+        <module name="bocit-system" />
+        <module name="bocit-serverroom" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-bdap/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-bdap/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-framework/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-framework/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-generator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-generator/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-interfaces/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-interfaces/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-opwt/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-opwt/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-quartz/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-quartz/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-serverroom/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-serverroom/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-system/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/bocit-system/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/boc-it/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
